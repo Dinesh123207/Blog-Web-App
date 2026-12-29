@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Blog-Web-App — Project Banner" />
+</p>
+
 # Blog Web Application (Flask)
 
 ## Detailed Summary
